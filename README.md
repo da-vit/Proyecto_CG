@@ -2,13 +2,12 @@
 
 **Universidad Nacional de San Antonio Abad del Cusco**
 Escuela Profesional de Ingeniería Informática y de Sistemas
-Curso   :  Computación Gráfica I 
-Semestre:  2026-II
+Curso: Computación Gráfica I — Semestre 2026-II
 
-| Entrega | Unidad | Contenido                                                              | 
-|---------|--------|------------------------------------------------------------------------|
-| Primera | I      | Escena urbana 2D **estática**: primitivas, relleno y clipping          |
-| Segunda | II     | Escena urbana 2D **animada**: transformaciones con matrices homogéneas |
+| Entrega | Unidad | Contenido | Estado |
+|---|---|---|---|
+| Primera | I | Escena urbana 2D **estática**: primitivas, relleno y clipping | ✅ |
+| Segunda | II | Escena urbana 2D **animada**: transformaciones con matrices homogéneas | ✅ |
 
 ![Escena animada](docs/animacion_entrega2.gif)
 
@@ -24,27 +23,13 @@ no se usa `glBegin(GL_LINES)`, `glTranslate`, `glRotate` ni ninguna otra funció
 
 ## 1. Integrantes y responsabilidades
 
-|                 Integrante          |    Primera entrega  | Segunda entrega |
-|-------------------------------------|---------------------|-----------------|
-| Keidy Sharmely Cochama Mamani       | 
-- Bresenham, recorte de líneas Cohen-Sutherland, carretera | 
-- **Composición** (señal de PARE que escala y rota) |
-
-| Lurancy Marilú Chipa Altamirano     | 
-- Circunferencia por punto medio, vehículos | 
-- **Traslación** de vehículos y **rotación** de ruedas |
-
-| Coral Bridney Wayra Cuadros Morales | 
-- Relleno scan-line, edificios y letreros | 
-- **Distorsión** (edificio inclinado) |
-
-| José Samuel Sánchez García          | 
-- Recorte de polígonos Sutherland-Hodgman, casa y árboles | 
-- **Escala** (árbol) y **reflexión** (auto reflejado) |
-
-| David Araoz Lupinta                 | 
-- Estructura base, cielo, sol, nubes, semáforo, PARE, postes | 
-- Módulo de **matrices**, **bucle de animación**, traslación de **nubes** |
+| Integrante | Primera entrega | Segunda entrega |
+|---|---|---|
+| Keidy Sharmely Cochama Mamani | Bresenham, recorte de líneas Cohen-Sutherland, carretera | **Composición** (señal de PARE que escala y rota) |
+| Lurancy Marilú Chipa Altamirano | Circunferencia por punto medio, vehículos | **Traslación** de vehículos y **rotación** de ruedas |
+| Coral Bridney Wayra Cuadros Morales | Relleno scan-line, edificios y letreros | **Distorsión** (edificio inclinado) |
+| José Samuel Sánchez García | Recorte de polígonos Sutherland-Hodgman, casa y árboles | **Escala** (árbol) y **reflexión** (auto reflejado) |
+| David Araoz Lupinta | Estructura base, cielo, sol, nubes, semáforo, PARE, postes | Módulo de **matrices**, **bucle de animación**, traslación de **nubes** |
 
 ---
 
@@ -61,21 +46,21 @@ cmake --build build -j
 
 ### Controles
 
-| Tecla   |                   Acción                                             |
-|----|----|----------------------------------------------------------------------|
-| **1**   | Activar / desactivar **traslación** (vehículos y nubes)              |
-| **2**   | Activar / desactivar **rotación** (ruedas)                           |
-| **3**   | Activar / desactivar **escala** (árbol)                              |
-| **4**   | Mostrar / ocultar la **reflexión** (auto del carril de arriba)       |
-| **5**   | Activar / desactivar la **distorsión** (edificio azul)               |
-| **6**   | Activar / desactivar la **composición** (señal de PARE)              |
-| ESPACIO | Pausar / reanudar la animación                                       |
-| **M**   | Imprimir en consola las **matrices actuales** de cada transformación |
-| Flechas | Mover la ventana de visualización                                    |
-| Z / X   | Achicar / agrandar la ventana de visualización                       |
-| R       | Restaurar la ventana inicial                                         |
-| V       | Mostrar / ocultar el marco rojo de la ventana                        |
-| ESC     | Salir                                                                |
+| Tecla | Acción |
+|---|---|
+| **1** | Activar / desactivar **traslación** (vehículos y nubes) |
+| **2** | Activar / desactivar **rotación** (ruedas) |
+| **3** | Activar / desactivar **escala** (árbol) |
+| **4** | Mostrar / ocultar la **reflexión** (auto del carril de arriba) |
+| **5** | Activar / desactivar la **distorsión** (edificio azul) |
+| **6** | Activar / desactivar la **composición** (señal de PARE) |
+| ESPACIO | Pausar / reanudar la animación |
+| **M** | Imprimir en consola las **matrices actuales** de cada transformación |
+| Flechas | Mover la ventana de visualización |
+| Z / X | Achicar / agrandar la ventana de visualización |
+| R | Restaurar la ventana inicial |
+| V | Mostrar / ocultar el marco rojo de la ventana |
+| ESC | Salir |
 
 ---
 
