@@ -3,7 +3,6 @@
 //   - Semaforo      : poste + caja + 3 luces (circulos de punto medio)
 //   - Senal de PARE : octogono (poligono + scan-line) + texto (Bresenham)
 //   - Postes de luz : poste (poligono) + brazo (Bresenham) + foco (punto medio)
-//
 // SEGUNDA ENTREGA - COMPOSICION en la senal de PARE (Keidy Cochama):
 //   la senal primero ESCALA y luego ROTA respecto a su centro C:
 //       M = T(C) * R(theta) * S(s, s) * T(-C)
@@ -16,7 +15,7 @@
 //
 // Se dibujan DESPUES del pasto y la casa: el orden de insercion es
 // el orden de dibujo, si no el suelo los taparia.
-// Todo se agrega a g_escena. Rejilla 320x240, Y hacia ARRIBA.
+// Todo se agrega a g_escena. Rejilla 320x240, Y hacia ARRIBA
 // ============================================================
 
 #include <cmath>
