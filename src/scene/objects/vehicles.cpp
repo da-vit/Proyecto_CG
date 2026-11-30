@@ -51,6 +51,7 @@ struct Camion { double x; int y; Color carga; Color cabina; double anguloRuedas;
 //   neumatico (disco negro) y llanta (disco gris): punto medio
 //   2 rayos cruzados (Bresenham) que GIRAN theta grados respecto al centro:
 //       Mrueda = Mvehiculo * T(cx,cy) * R(theta) * T(-cx,-cy)
+
 void dibujarRueda(const char* nombre, int cx, int cy, double theta,
                   const Matriz3x3& Mvehiculo)
 {
